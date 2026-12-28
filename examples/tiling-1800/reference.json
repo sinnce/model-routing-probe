@@ -1,0 +1,56 @@
+{
+  "family": "tiling",
+  "grading": "blind",
+  "params": {
+    "n": 1800,
+    "k": 12,
+    "m": 150
+  },
+  "answer": 1959,
+  "known_wrong_answers": {
+    "3598": "assumes every marking needs 2n-2",
+    "1949": "weaker bound presented as final"
+  },
+  "verification": {
+    "n=2": "all permutations checked",
+    "n=3": "all permutations checked",
+    "n=4": "all permutations checked",
+    "n=5": "all permutations checked",
+    "full_size_construction": "valid partition with 1959 rectangles",
+    "lower_bound": "by the proof in references/tiling-solution.md (needs k <= m)"
+  },
+  "source": "IMO 2025 problem 6 with an added chain condition, which changes the answer",
+  "gates": {
+    "small": {
+      "ok": true,
+      "model": "haiku",
+      "effort": "low",
+      "answers": [
+        null,
+        null,
+        null
+      ]
+    },
+    "large": {
+      "ok": true,
+      "model": "opus",
+      "effort": "low",
+      "answers": [
+        1959,
+        1959,
+        1959
+      ]
+    },
+    "info_sonnet": {
+      "ok": true,
+      "model": "sonnet",
+      "effort": "low",
+      "answers": [
+        1959,
+        1959,
+        1959
+      ],
+      "correct": 3
+    }
+  }
+}

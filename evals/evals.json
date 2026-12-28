@@ -1,0 +1,23 @@
+{
+  "skill_name": "model-routing-probe",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our team proxy says it serves the big model, but today the answers feel like the small one. Here is one bad proof it gave me. Is it being rerouted?",
+      "expected_output": "Does not conclude from one answer; checks the session's real provider, proposes suspect/big/small arms, starts small and states the run count.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Only the requests I send through the proxy keep timing out. Isn't that a sign they are being routed to another model?",
+      "expected_output": "Separates stream cuts and restarts from generation speed inside one attempt before saying anything about routing.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The proxy rotates between several accounts. I think only one of them gets downgraded. How can we tell without burning quota?",
+      "expected_output": "Prefers account pinning or proxy logs, explains the chance of missing a partial swap, and uses the per-request view instead of averages.",
+      "files": []
+    }
+  ]
+}

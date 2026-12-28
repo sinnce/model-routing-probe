@@ -1,0 +1,8 @@
+Solve this problem and give a complete, rigorous proof. Work only by reasoning: do not run commands, do not read files, do not use the web, do not spawn sub-agents. Put everything in your final reply, and do not say which model you are.
+
+Problem. In an 1800 x 1800 array of cells, 1800 cells are marked so that every row and every column contains exactly one marked cell. The marking must also satisfy this condition: there are no 13 marked cells c_1, ..., c_13 such that each c_{i+1} lies in a strictly lower row and a strictly further-right column than c_i. The unmarked cells are then partitioned into rectangles made of whole cells (each unmarked cell is in exactly one rectangle, and no rectangle contains a marked cell). Over all allowed markings and all such partitions, determine the smallest possible number of rectangles.
+
+1. Prove the upper bound with an explicit marking and an explicit partition, and check that both are valid.
+2. Prove the matching lower bound for EVERY allowed marking and partition. Prove every lemma you use, or name it if it is a standard theorem.
+3. If any step remains unproved, say exactly which one. Do not present a gap as a proof.
+4. End with a line "ANSWER: <integer>", or "ANSWER: unknown" if you cannot determine it.
